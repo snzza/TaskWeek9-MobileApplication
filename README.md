@@ -1,7 +1,20 @@
-# Task Week 8 — Login + Home Profil Firebase
+# Task Week 9 — Firebase Cloud Messaging (melanjutkan Task Week 8)
+
+Proyek ini lanjutan dari Task Week 8 (login + home profil Firebase).
+Yang baru di Week 9: notifikasi push pakai Firebase Cloud Messaging,
+dikirim dari web PHP (`backend/php/`).
 
 Halaman login + home page yang nampilin profil, terintegrasi Firebase.
 Project Firebase: MyProjectFirebase (`myprojectfirebase-11020`).
+
+## Yang baru di Week 9
+
+- Aplikasi bisa menerima notifikasi push (Firebase Cloud Messaging):
+  token tampil di Home, notifikasi muncul di foreground / background /
+  terminated, klik notifikasi buka halaman detail.
+- Web pengirim notifikasi (`backend/php/`): kirim notifikasi dari web PHP
+  pakai FCM HTTP v1 API + `service-account.json`. Cara jalaninnya ada di
+  `backend/php/README.md`.
 
 ## Yang sudah jadi
 
@@ -82,6 +95,6 @@ user login → Firebase validasi → home baca profil dari Firestore.
 
 | Hari | Isi commit |
 | --- | --- |
-| Hari 1 | Setup Firebase: project Console, `firebase_options.dart`, `google-services.json`, tambah package Firebase, `main.dart` init |
-| Hari 2 | Halaman login (`screens/login_page.dart`) + halaman home profil dari Firestore (`screens/home_page.dart`) + tes widget login |
-| Hari 3 | README |
+| Hari 1 (28 Nov) | Web pengirim notifikasi FCM (`backend/php/index.php`) |
+| Hari 2 (29 Nov) | `.htaccess` + `service-account.json` ke `.gitignore` |
+| Hari 3 (30 Nov) | README (web PHP + bagian Week 9 di README ini) |
